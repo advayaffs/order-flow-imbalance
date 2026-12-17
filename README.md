@@ -47,12 +47,11 @@ OFI did not beat the training-up-rate baseline on accuracy and tied its displaye
 
 A toy queue model cannot establish live-market predictability. Real multi-session quotes, walk-forward evaluation, uncertainty intervals and transaction-cost-aware execution are needed before drawing trading conclusions.
 
-## Requirements and files
+## Files
 
 Python 3.9+; no third-party dependencies are required.
 
-- `order_flow_imbalance.py` — original project implementation.
-- `requirements.txt` — dependency notes.
-- `results/` — outputs from the example run, including [terminal output](results/example_run.txt).
+- `order_flow_imbalance.py`: the full implementation.
+- `example_run.txt`: output from the example run.
 
-The example was rerun using the bundled source. This is a research/educational project; it is not a production system.
+This is a research and learning project, not a production system.
